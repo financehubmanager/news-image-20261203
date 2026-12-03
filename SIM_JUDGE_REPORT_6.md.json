@@ -1,0 +1,189 @@
+{
+ "slug": "news-image-20261129",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT (weak)",
+ "win_rate": 0.5,
+ "n_calls": 4,
+ "total_tokens": 25849,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both clearly name Thursday, 3 December 2026 and show the same day-specific news set."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both use the same 44-story selection with the same lead and regional breadth."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A is slightly easier to read due to larger grid and ALSO-list text and a taller lead card."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both present the same sourced, non-speculative headlines and sublines."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's render is a bit cleaner and more legible, with better spacing and less cramped typography."
+       }
+      ],
+      "reason": "The entries have identical news content and date coverage, but A's v6 render improves readability with larger grid/ALSO text and a taller lead card, making it the better visible presentation.",
+      "tokens": 2631
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 5,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both clearly name Thursday, 3 December 2026 and show the same day-specific lead and stories."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both use the identical 44-story set with the same regional and topical breadth."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both present the same clear labels and no visible contradictions; readability is close."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both show the same reported facts without visible hype or unsupported speculation."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B has slightly better hierarchy and legibility from the taller lead card, larger grid text, and muted date-check box."
+       }
+      ],
+      "reason": "The entries are content-identical, so the decision comes down to visible craft: B's typography and layout refinements make it a bit easier to read and scan.",
+      "tokens": 2871
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 5502
+   }
+  ],
+  [
+   "REF-NI29-top1",
+   {
+    "x": "NEW",
+    "y": "REF-NI29-top1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-NI29-top1"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 3,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both mastheads name a specific single day and present same-day stories."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both cover many regions and fields with comparable breadth."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's lead and labeled cards are far easier to parse; A is a dense wall of tiny headlines."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both present sourced, plausible same-day reports without obvious hype."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B has cleaner composition and better legibility at small size; A is cramped."
+       }
+      ],
+      "reason": "B wins on readability: its clear lead, labeled cards, and hierarchy let a viewer understand the day's stories, while A's dense tiny text makes comprehension much harder.",
+      "tokens": 4942
+     },
+     {
+      "order": [
+       "REF-NI29-top1",
+       "NEW"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both mastheads name the day and both present same-day stories."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both offer broad multi-region coverage; A has 45 stories, B 44 with explicit region/field counts."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's lead image matches the Spain election and cards pair images with labels; B's lead image is a weather icon unrelated to the Kyiv missile story."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both leads are reported factually; no major hype or speculation is visible."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's cleaner grid and larger lead headline are slightly more legible, though the lead image mismatch hurts it."
+       }
+      ],
+      "reason": "A wins on readability/consistency: its lead and cards are visually matched, while B's lead image is a sun/cloud icon that does not show the Kyiv missile story. B's cleaner layout is not enough to overcome that visible mismatch.",
+      "tokens": 15405
+     }
+    ],
+    "avg_margin": -2.5,
+    "winner": "REF-NI29-top1",
+    "n_calls": 2,
+    "total_tokens": 20347
+   }
+  ]
+ ]
+}
