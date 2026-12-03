@@ -1,0 +1,189 @@
+{
+ "slug": "news-image-20261129",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT (weak)",
+ "win_rate": 0.5,
+ "n_calls": 4,
+ "total_tokens": 22330,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A's measles item is dated/published 2 Dec; B's Ebola trial is a 30 Nov/1 Dec event, not a 2-3 Dec story."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both use the same 44-story layout and broad cross-region/beat selection; the health swap does not materially change breadth."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "B's Ebola item is known not to belong to the day, while A's health item is consistent with the date."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A reports a current 2 Dec health story; B presents an older trial as part of the day's news."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Layout, legibility, and rendering are essentially identical."
+       }
+      ],
+      "reason": "A wins because its health story fits the 3 Dec 2026 news day, while B includes an Ebola trial event from 30 Nov/1 Dec, violating the one-day requirement.",
+      "tokens": 2803
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Both name Thursday 3 December 2026, but A includes an Ebola item from 1 Dec while B excludes it."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Both are broad 44-story grids, but B's health replacement is more current for the day."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B avoids a known out-of-date health story, making the page read more coherently."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's measles item is dated 2 Dec and sourced; A's Ebola item is not a 2-3 Dec event."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Layout, legibility, and rendering are essentially equal."
+       }
+      ],
+      "reason": "B wins because it keeps the same broad front page while replacing A's out-of-date Ebola story with a correctly dated 2 Dec measles story and listing Ebola in the date-check exclusions.",
+      "tokens": 3844
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 6647
+   }
+  ],
+  [
+   "REF-NI29-top1",
+   {
+    "x": "NEW",
+    "y": "REF-NI29-top1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-NI29-top1"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is explicitly all Sunday 29 Nov 2026, while A mixes 2 and 3 Dec stories despite claiming 3 Dec."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's map and region/field counts make cross-region breadth clearer; A is broad but less systematic."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's lead, illustrations, and labels make the day easier to follow; A's dense small text is harder to parse."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both use status badges and sourced labels without obvious contradictions."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B has cleaner hierarchy and more legible composition; A is text-heavy and cramped."
+       }
+      ],
+      "reason": "B wins on criterion 1: it is explicitly one day (29 Nov 2026), while A mixes 2 and 3 Dec stories. B also reads more clearly and broadly.",
+      "tokens": 6443
+     },
+     {
+      "order": [
+       "REF-NI29-top1",
+       "NEW"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is explicitly a single-day 29 Nov edition; B names 3 Dec but includes 2 Dec stories."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A shows 45 stories plus a world map and region/field counts, giving slightly broader explicit coverage."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's dates and date-check are consistent; B's footer conflicts with its 2 Dec story dates."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both use sources and status labels without obvious hype or unsupported speculation."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's cleaner grid and larger text are more legible than A's very dense page."
+       }
+      ],
+      "reason": "A wins on the first criterion because it is a consistent one-day 29 Nov edition, while B mixes 2 and 3 Dec despite claiming every story is from 3 Dec; A also has slightly broader explicit coverage.",
+      "tokens": 9240
+     }
+    ],
+    "avg_margin": -2.5,
+    "winner": "REF-NI29-top1",
+    "n_calls": 2,
+    "total_tokens": 15683
+   }
+  ]
+ ]
+}
