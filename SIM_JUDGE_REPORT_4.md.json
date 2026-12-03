@@ -1,0 +1,189 @@
+{
+ "slug": "news-image-20261129",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT (weak)",
+ "win_rate": 0.5,
+ "n_calls": 4,
+ "total_tokens": 19060,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Both name 3 Dec 2026, but A visibly carries more verified 3 Dec stories while B retains more 2 Dec-rooted items."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A adds a world map with region/field/continent counts and broader verified 3 Dec coverage; B lacks the map."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both are readable newspaper layouts with clear labels; A's map and B's date-check box are similarly legible."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A's extra stories are framed as verified 3 Dec reports with status badges and date-check exclusions."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Both are clean, but A's from-scratch map adds a clear compositional element without hurting legibility."
+       }
+      ],
+      "reason": "A wins on the first criterion because it is more clearly a 3 Dec 2026 edition: it replaces more stale 2 Dec items with verified same-day events, and its map/region counts strengthen breadth.",
+      "tokens": 4874
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Both name 3 Dec 2026, but B visibly carries more verified 3 Dec stories while A retains more 2 Dec carryover."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B adds a world map with 11 regions/8 fields/4 continents and broader verified events; A has no region/field counts."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's replaced stories are clearer and more plausible, while A includes questionable items such as the Eurovision/Khamenei line."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B foregrounds reported/verified events and avoids more of A's speculative or implausible claims."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both are clean, legible newspaper compositions; B's extra map does not hurt readability."
+       }
+      ],
+      "reason": "B wins on the first criterion because it shows more of the named day's specific news, and its added map/breadth and more plausible story set reinforce the advantage.",
+      "tokens": 4285
+     }
+    ],
+    "avg_margin": 3.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 9159
+   }
+  ],
+  [
+   "REF-NI29-top1",
+   {
+    "x": "NEW",
+    "y": "REF-NI29-top1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-NI29-top1"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is explicitly a single-day 29 Nov 2026 edition, while A admits 14/44 stories including the Kyiv lead are still rooted on 2 Dec despite claiming 3 Dec."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both are broad multi-region sheets with similar story counts and region/field coverage."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's card layout and short labels are easier to parse as a day summary; A's dense grid and stale lead create inconsistency."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's date discipline and status labels are more faithful; A's 'every one from 3 Dec' claim conflicts with its 2 Dec-rooted stories."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B has clearer card separation and illustrations; A is clean but very dense at contact-sheet size."
+       }
+      ],
+      "reason": "Criterion 1 decides: B is a coherent single-day 29 Nov 2026 edition, while A's own outline says many stories including the lead are still from 2 Dec, undermining its 3 Dec claim.",
+      "tokens": 4877
+     },
+     {
+      "order": [
+       "REF-NI29-top1",
+       "NEW"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A explicitly covers Sunday 29 Nov 2026, while B's outline admits 14 of 44 stories are still rooted on 2 Dec."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both offer broad multi-region, multi-field coverage with maps and counts (A 45 stories; B 44 stories, 11 regions, 8 fields)."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's larger lead and cleaner grid make the day's events easier to scan and understand."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A gives every story a status label, while B only badges the lead and big stories."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B has a cleaner, less cramped composition and more legible hierarchy."
+       }
+      ],
+      "reason": "A wins criterion 1 because it is a true single-day 29 Nov 2026 edition, whereas B mixes in 2 Dec stories despite its 3 Dec masthead; B's cleaner layout does not outweigh that core date failure.",
+      "tokens": 5024
+     }
+    ],
+    "avg_margin": -3.0,
+    "winner": "REF-NI29-top1",
+    "n_calls": 2,
+    "total_tokens": 9901
+   }
+  ]
+ ]
+}
