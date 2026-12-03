@@ -1,0 +1,189 @@
+{
+ "slug": "news-image-20261129",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT (weak)",
+ "win_rate": 0.5,
+ "n_calls": 4,
+ "total_tokens": 22050,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is fully dated 3 Dec 2026, while B's lead and 14 stories are still 2 Dec events."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Both are broad, but A selects the day's most impactful stories rather than stale prior-day items."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A reads consistently as a 3 Dec paper; B's 2 Dec lead contradicts its 3 Dec masthead."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A's lead is sourced to 3 Dec reporting, while B presents a previous-day attack under the 3 Dec date."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both use the same clean newspaper layout and remain legible at contact-sheet size."
+       }
+      ],
+      "reason": "Criterion 1 decides: A is a fully refreshed 3 December 2026 newspaper, while B still leads with a 2 December event and includes 14 stale stories. The visible masthead/lead mismatch in B makes A clearly stronger on the core one-day-news requirement.",
+      "tokens": 3252
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B's masthead and all stories are 3 Dec; A's lead and 14 stories are 2 Dec events under a 3 Dec masthead."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Both have broad 44-story layouts, but B's selection is entirely current-day and includes more verified sources."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B avoids the stale/contradictory lead; A presents prior-day events as part of 3 Dec."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's lead and subline are attributed to 3 Dec AP/Reuters; A's lead is a 2 Dec report."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both use the same clean newspaper layout and remain legible at contact-sheet size."
+       }
+      ],
+      "reason": "Criterion 1 decides: B is a true 3 December 2026 one-day newspaper, while A's lead and many stories are still 2 December events despite the 3 December masthead.",
+      "tokens": 2985
+     }
+    ],
+    "avg_margin": 4.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 6237
+   }
+  ],
+  [
+   "REF-NI29-top1",
+   {
+    "x": "NEW",
+    "y": "REF-NI29-top1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-NI29-top1"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 3,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both name a single day and date and present that day's stories."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A shows slightly broader explicit regional/field counts and more column headlines, though B is also broad."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's larger cards, clear lead, and map make each story much easier to grasp at a glance; A's dense tiny columns are hard to read."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both appear faithful to reported events with no obvious hype or contradiction visible."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B has cleaner composition, stronger hierarchy, and better legibility; A is cramped and text-heavy."
+       }
+      ],
+      "reason": "B wins because its clearer layout and readable story cards make the day's news comprehensible, while A's dense small text and meta date-check box hurt readability.",
+      "tokens": 6769
+     },
+     {
+      "order": [
+       "REF-NI29-top1",
+       "NEW"
+      ],
+      "winner": "REF-NI29-top1",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both name the day/date and show same-day events."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's Ukraine lead is more globally impactful and its map card documents broad regional/field spread."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's image cards and short labels are easier to scan; B's dense columns and date-check meta box are harder to read."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both present reported events without obvious hype or speculation."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A has clearer visual hierarchy and more legible headlines/images at small size; B is text-heavy and tiny."
+       }
+      ],
+      "reason": "B has a slightly stronger lead and breadth, but A is much more readable and better crafted, so the later readability/craft advantage decides it.",
+      "tokens": 9044
+     }
+    ],
+    "avg_margin": -2.5,
+    "winner": "REF-NI29-top1",
+    "n_calls": 2,
+    "total_tokens": 15813
+   }
+  ]
+ ]
+}
